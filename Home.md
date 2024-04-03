@@ -1,0 +1,2 @@
+Welcome to the Wilfrid-s-Repository wiki!
+# Hello my name is Wilfrid and I'm a student for Tech 190 in Montgomery College. This is my first time using Github and I'm hoping I can do well on passing my classes. There will be moments that I can't be in class on Thursday because of my job, but I'll keep on turning in my work to you Mr.Su. If I do need help on anything, I'll ask you and my allies in class. Thank you and I hope you have a great day!
